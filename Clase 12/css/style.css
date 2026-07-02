@@ -1,0 +1,204 @@
+
+html{
+scroll-behavior: smooth;
+
+}
+
+*{ 
+margin:0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+
+background-color:#eef7ff;
+font-family: 'Gill Sans', 'Gill Sans MT', calibri, 'Trebuchet MT', sans-serif;
+}
+
+header{
+width: 100%;
+padding: 2px;
+background-color: #4d869c;
+color: #fff;
+}
+
+nav {
+background-color: #7ab2b2;
+color: #fff;
+width: 100%;
+}
+
+nav ul {
+list-style: none;
+}
+
+nav ul li {
+display: inline-block;
+padding: 10px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#fff;
+padding: 10px;
+}
+
+nav ul li:hover {
+background-color: #4d869c;
+color: #fff;
+}
+
+main {
+background-color: #cde8e5;
+color:gray;
+width: 80%;
+margin: 25px auto;
+}
+
+section {
+text-align: justify;
+padding: 20px;
+}
+
+p{
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 150%;
+}
+
+footer {
+width: 100%;
+padding: 5px;
+background-color:#cde8e5;
+text-align: center;
+}
+
+
+.subir{
+width: 80px;
+height: 45px;
+background-color: #4d869c;
+color: #fff;
+border: 2px solid #fff;
+border-radius: 5px;
+position: fixed;
+bottom: 55px;
+right: 15px;
+z-index: 100;
+transition: all;
+}
+
+.subir p{
+
+font-size: 20px;
+text-align: center;
+margin-top: 5px;
+text-shadow: 1px 0 5px #000 ;
+
+}
+
+.subir:hover{
+    width: 90px;
+background-color: #7ab2b2;
+}
+
+.hero{
+width: 100%;
+height: 300px;
+background-image:url(../assets/img/portada1.jpg);
+background-position: center;
+background-attachment: fixed;
+}
+
+section ul{
+
+margin-left: 70px;
+}
+
+section p{
+
+padding: 0 20px;
+margin: 16px 0;
+
+}
+
+article{
+margin: 20px auto;
+text-align: center;
+}
+
+article img{
+width: 60%;
+height: 50%;
+box-shadow: 15px 15px 20px gray;
+
+}
+
+footer{
+background-color:#0db7f7;
+color: white;
+text-align:center;
+}
+
+.formulario{
+
+width: 60%;
+margin: 50px auto;
+padding: 15px;
+}
+
+.formulario h2{
+margin-bottom: 20px;
+}
+
+form{
+text-align:left;
+}
+
+input, textarea, select {
+
+width: 100%;
+padding: 12px 20px;
+margin: 8px 0px;
+border: 1px solid #ccc;
+border-radius: 10px;
+background-color: #fff;
+
+}
+
+.guardar, .cancelar
+{
+width: 100%;
+font-size: 16px;
+padding: 12px 20px;
+margin: 8px 0px;
+border: none;
+border-radius: 10px;
+}
+
+.guardar{
+background-color: #0a33ed;
+color: white;
+}
+
+.guardar:hover{
+background-color:#0db9f779; }
+
+.cancelar {
+background-color:
+cornflowerblue;
+color: white;
+}
+
+.cancelar:hover{
+background-color: #0db9f779;
+
+}
+
+header a{
+
+color: #fff;
+
+text-decoration: none;
+
+}
